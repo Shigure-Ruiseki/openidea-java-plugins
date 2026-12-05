@@ -1,4 +1,4 @@
-repository = "https://github.com/Shigure-Ruiseki/openidea-java-plugins"
+repository = "https://github.com/Shigure-Ruiseki/openidea-java-debug"
 suggest = ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts"]
 
 [[versions]]
